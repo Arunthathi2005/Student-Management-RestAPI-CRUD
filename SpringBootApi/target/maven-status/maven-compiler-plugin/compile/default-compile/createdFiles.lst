@@ -1,0 +1,3 @@
+model\Student.class
+com\spring\SpringBootApi\App.class
+controller\StudentController.class
